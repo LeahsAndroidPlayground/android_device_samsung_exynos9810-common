@@ -359,5 +359,16 @@ PRODUCT_PACKAGES += \
 PRODUCT_COPY_FILES += \
     $(COMMON_PATH)/configs/wifi/wpa_supplicant_overlay.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/wpa_supplicant_overlay.conf
 
+# Debloat stuff
+PRODUCT_PACKAGES += \
+  RemovePackages
+
+# Don't need this half-finished music player
+TARGET_INCLUDE_ACCORD := false
+
+PRODUCT_PACKAGES += \
+    Jelly \
+    Twelve
+
 # Derp Build Type
 DERPFEST_BUILD_TYPE := Community

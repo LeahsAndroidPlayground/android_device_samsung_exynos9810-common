@@ -1,0 +1,32 @@
+android_app_import {
+    name: "RemovePackages",
+    apk: "DebloatDummy.apk",
+    presigned: true,
+    preprocessed: true,
+
+    overrides: [
+        "CalculatorGoogle",
+        "CalendarGoogle",
+        "Chrome64",
+        "GoogleContacts",
+        "Maps",
+        "Photos",
+        "Gmail2",
+        "talkback",
+        "FilesGoogle",
+        "YouTube",
+        "Drive",
+        "Accord",
+        "FossifyGallery",
+        "Jelly",
+        "Etar",
+        "Gemini",
+        "PlayAutoInstallConfig",
+        "FossifyGallery",
+        "Etar",
+    ],
+    dex_preopt: {
+    	enabled: false,
+    },
+    privileged: true,
+}
